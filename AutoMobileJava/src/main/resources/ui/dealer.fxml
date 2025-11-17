@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" alignment="CENTER" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.autopurchase.ui.DealerWindow">
+
+    <Label text="Dealer Panel" style="-fx-font-size: 22;" />
+
+    <ComboBox fx:id="typeBox" promptText="Type (2-WHEELER / 4-WHEELER)" />
+
+    <TextField fx:id="brandField" promptText="Brand" />
+    <TextField fx:id="modelField" promptText="Model" />
+    <TextField fx:id="priceField" promptText="Price" />
+    <TextField fx:id="quantityField" promptText="Quantity" />
+
+    <Button text="Add Vehicle" onAction="#addVehicle" />
+
+    <Button text="Logout" onAction="#logout" style="-fx-background-color: red; -fx-text-fill: white;"/>
+
+</VBox>

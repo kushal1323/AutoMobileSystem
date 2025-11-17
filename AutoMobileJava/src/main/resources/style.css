@@ -1,0 +1,50 @@
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-base: #1e1e1e;
+    -fx-background-color: #1e1e1e;
+    -fx-text-fill: #e0e0e0;
+}
+
+.label {
+    -fx-text-fill: #e0e0e0;
+    -fx-font-size: 14px;
+}
+
+.text-field, .password-field {
+    -fx-background-color: #2a2a2a;
+    -fx-text-fill: #ffffff;
+    -fx-background-radius: 8;
+    -fx-padding: 8;
+    -fx-border-color: #3a3a3a;
+    -fx-border-radius: 8;
+}
+
+.button {
+    -fx-background-color: linear-gradient(to bottom, #3e3e3e, #2c2c2c);
+    -fx-text-fill: white;
+    -fx-background-radius: 10;
+    -fx-padding: 10 20;
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+    -fx-border-color: transparent;
+}
+
+.button:hover {
+    -fx-background-color: linear-gradient(to bottom, #505050, #3a3a3a);
+}
+
+.card {
+    -fx-background-color: #252525;
+    -fx-background-radius: 12;
+    -fx-padding: 18;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 15, 0, 0, 5);
+}
+
+.table-view {
+    -fx-background-color: #1e1e1e;
+}
+
+.table-row-cell {
+    -fx-text-fill: white;
+}
+
